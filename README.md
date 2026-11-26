@@ -33,6 +33,10 @@ v1.1 adds to v1.0 and does not replace it. Download v1.0 first, then v1.1 if you
 - When sharing or making derivative works, please credit the author and link to this repository.
 - Files are provided as-is. Check dimensions and tolerances yourself before prototyping or manufacturing.
 
+## License
+
+© 2026 Ephemeral. This project is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). See [LICENSE](LICENSE) for the full text.
+
 ## Feedback
 
 Questions and suggestions are welcome in [Issues](https://github.com/Ephem-eral/Zhuang-TKL/issues).

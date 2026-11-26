@@ -33,6 +33,10 @@ v1.1 是对 v1.0 的补充，不是完整替换。请先下载 v1.0，需要改�
 - 转载或二次创作请注明出处并附上本仓库链接。
 - 文件按现状提供，请自行确认尺寸与公差后再打样或加工。
 
+## 授权协议
+
+© 2026 Ephemeral。本项目采用 [知识共享 署名-非商业性使用 4.0 国际许可协议（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)授权，协议全文见 [LICENSE](LICENSE)。
+
 ## 反馈
 
 有问题或建议，欢迎在 [Issues](https://github.com/Ephem-eral/Zhuang-TKL/issues) 中提出。
