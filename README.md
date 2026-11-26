@@ -8,6 +8,8 @@ Showcase: <https://www.zfrontier.com/app/flow/mkwy8gjRaPLl>
 
 ## What's included
 
+All models are in STEP format (`.step`) and open in common CAD software such as Fusion 360, SolidWorks and FreeCAD.
+
 - 7 plate designs
 - 6 top cases
 - 2 bottom cases (v1.1 adds 2 more)

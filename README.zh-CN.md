@@ -8,6 +8,8 @@
 
 ## 包含内容
 
+模型文件均为 STEP 格式（`.step`），可用 Fusion 360、SolidWorks、FreeCAD 等常见 CAD 软件打开。
+
 - 7 种定位板
 - 6 种上盖
 - 2 种底壳（v1.1 另外新增 2 种）
